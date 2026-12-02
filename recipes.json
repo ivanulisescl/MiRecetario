@@ -1281,5 +1281,30 @@
       "Mezclar en bowl a temperatura ambiente y a disfrutar.",
       "También se puede sustituir parte de la avena por gofio (de tueste ligero), o simplemente añadirle un poco a la avena para darle un toque."
     ]
+  },
+  {
+    "id": 53,
+    "category": "desayunos",
+    "title": "Bizcocho de plátano",
+    "description": "Al rico plátano",
+    "image": "assets/img/recetas/bizcocho-de-platano.jpg",
+    "ingredients": [
+      "4 plátanos",
+      "3 huevos",
+      "3 claras",
+      "200g de azúcar",
+      "350g de harina de trigo",
+      "20g de levadura química",
+      "100g de AOVE"
+    ],
+    "steps": [
+      "Pelamos los plátanos y los machacamos con un tenedor. Como estarán muy blandos no necesitaremos trabajarlos mucho para conseguir un puré.",
+      "Batimos los huevos junto con las claras y el azúcar hasta blanquear y doblar su volumen. Mejor que nos ayudemos de unas varillas eléctricas, nos facilitarán la tarea.",
+      "Añadimos el aceite y continuamos batiendo.",
+      "A continuación incorporamos los plátanos, removemos y agregamos la harina y la levadura química.",
+      "Mezclamos bien hasta asegurarnos que no quedan grumos en la masa y vertemos en un molde cubierto con papel sulfurizado.",
+      "Introducimos en el horno, pre-calentado a 180ºC arriba y abajo, y cocemos durante 45 minutos o hasta que comprobemos con una broqueta que el interior está cocido.",
+      "Retiramos y enfriamos antes de desmoldar."
+    ]
   }
 ]
